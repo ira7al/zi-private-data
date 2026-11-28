@@ -1,11 +1,11 @@
 {
- "saved_at": "18:10 EET",
+ "saved_at": "18:22 EET",
  "note": "no secrets in this file; tokens live in Kaggle secrets and the vault",
  "owner_chat_id": {
   "chat_id": 7835590874
  },
- "bot_build": "2026-11-28.60",
- "code_sha": "329812cab24c9c59f9b06afbc89d6c03699adc0f",
+ "bot_build": "2026-11-28.62",
+ "code_sha": "832e03b2c8e77ff6f05030aab5780042eba74b92",
  "readme_pin_commit": "966b3f7bd04ed54e29eb97a68d4f529b54dabd5f",
  "engine": {
   "model": "acestep-v15-turbo",
@@ -49,6 +49,6 @@
   "57 reference audio (flag fixed in .59)"
  ],
  "session": "new Kaggle session started 17:51 EET after the old one ended; booted 18:03",
- "boot_notes": "The Kaggle notebook cells are STALE: the engine cell does not define MODELS or WORK, and the server cell starts without ACESTEP_NO_INIT=false (models stay unloaded, MODELS undefined). Working recipe: setup cell, server cell, then kill acestep-api and restart it with ACESTEP_NO_INIT=false (turbo, LM 0.6B), set MODELS=['acestep-v15-turbo'] and WORK=LOCAL_TMP in the kernel, run boot.py (patches) then reload_bot.py. Download references/ref1.mp3 from this repo to /tmp/zi_work/references/. Dev should fix the notebook cells.",
+ "boot_notes": "(.62: boot.py now has a preflight; the engine cell must run from a file so inspect.getsource works. Live recipe used: write the engine cell from the repo notebook to a .py file, compile with that filename, clear patch guards, run boot.py.) Old note: the Kaggle notebook cells are STALE: the engine cell does not define MODELS or WORK, and the server cell starts without ACESTEP_NO_INIT=false (models stay unloaded, MODELS undefined). Working recipe: setup cell, server cell, then kill acestep-api and restart it with ACESTEP_NO_INIT=false (turbo, LM 0.6B), set MODELS=['acestep-v15-turbo'] and WORK=LOCAL_TMP in the kernel, run boot.py (patches) then reload_bot.py. Download references/ref1.mp3 from this repo to /tmp/zi_work/references/. Dev should fix the notebook cells.",
  "mastering_tuned": "hp25, bass<150Hz mono, side cut, highshelf -3dB @5k, lowpass 16k, gain + alimiter 0.80; gives -14 LUFS, TP -1.4 on 60 s tests"
 }
