@@ -1,7 +1,22 @@
 {
-  "count": 13,
+  "count": 14,
   "owner_telegram_id": 7835590874,
   "tracks": [
+    {
+      "actual_duration_sec": 330.0,
+      "bpm": 120,
+      "created": "20261128-124941",
+      "genre": "indie dance",
+      "id": "8abdfe89e1327660f984b0a2",
+      "instrumental": true,
+      "key": "E major",
+      "language": "en",
+      "prompt": "A minimalist 3D abstract visual composition set against a deep pitch-black background. Concentric, spiraling glossy metallic rings and dark cylindrical tubes twist smoothly inward toward a central vortex, creating a sense of infinite depth and hypnotic rotation. Subtle rim lighting in midnight blue, muted violet, and cool metallic silver highlights the curved surfaces with smooth specular reflections. High-contrast studio lighting, sleek modern electronic aesthetic, clean edges, sharp 3D rendering, no text, no logos. Style reference: playful, sun-soaked, live-feel bass guitar groove, four-on-the-floor kick, funky guitar chops, analog synth stabs, warm claps",
+      "quality": "high",
+      "seed": "1205145471,2554206527",
+      "starred": false,
+      "title": "indie dance Track 1256"
+    },
     {
       "actual_duration_sec": 330.0,
       "bpm": 124,
