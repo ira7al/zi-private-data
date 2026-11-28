@@ -1,0 +1,40 @@
+{
+ "saved_at": "2026-11-28 16:25:46 EET",
+ "note": "no secrets in this file; tokens live in Kaggle secrets and the vault",
+ "owner_chat_id": {
+  "chat_id": 7835590874
+ },
+ "bot_build": "2026-11-28.58",
+ "code_sha": "eef2c1b7ca7dce262450480786063bec0691b7ba",
+ "readme_pin_commit": "6315883481613076dc366025801e729cf137cff5",
+ "engine": {
+  "model": "acestep-v15-turbo",
+  "lm": "acestep-5Hz-lm-0.6B",
+  "gpu": "Kaggle T4 (fp16)",
+  "patches": [
+   "52",
+   "54 (light retry)",
+   "57 (reference audio)"
+  ],
+  "xl_turbo": "does not run on a T4 (OOM, NaN latents)",
+  "env": "ACESTEP_NO_INIT=false"
+ },
+ "reference": "references/ref1.mp3 in this repo (md5 9c16f459a88de6d5555ba6331b768676)",
+ "private_files": [
+  "library/7835590874.json",
+  "users/7835590874.json",
+  "references/ref1.mp3",
+  "state/releases.csv"
+ ],
+ "output_dir": "/kaggle/working/Zi_Music (lost at session end unless the notebook is saved/committed)",
+ "track_folders": 14,
+ "latest_tracks": [
+  "20261128-085651_P1-Indie-Dance-122-D-minor",
+  "20261128-090624_P2-Melodic-Techno-122-C-minor",
+  "20261128-091542_progressive-house-techno-Track-0922",
+  "20261128-093426_progressive-house-techno-Track-0942",
+  "20261128-124941_indie-dance-Track-1256"
+ ],
+ "session_end": "about 17:38 EET",
+ "boot": "run setup cell (turbo), engine cell, patches 52/54/57, bot reload cell (README section .58)"
+}
