@@ -1,12 +1,12 @@
 {
- "saved_at": "2026-11-28 16:25:46 EET",
+ "saved_at": "14:48 UTC (EET = UTC+2)",
  "note": "no secrets in this file; tokens live in Kaggle secrets and the vault",
  "owner_chat_id": {
   "chat_id": 7835590874
  },
- "bot_build": "2026-11-28.58",
- "code_sha": "eef2c1b7ca7dce262450480786063bec0691b7ba",
- "readme_pin_commit": "6315883481613076dc366025801e729cf137cff5",
+ "bot_build": "2026-11-28.59",
+ "code_sha": "84642695a7b55f8d436d000309b88a36b559119c",
+ "readme_pin_commit": "966b3f7bd04ed54e29eb97a68d4f529b54dabd5f",
  "engine": {
   "model": "acestep-v15-turbo",
   "lm": "acestep-5Hz-lm-0.6B",
@@ -36,5 +36,16 @@
   "20261128-124941_indie-dance-Track-1256"
  ],
  "session_end": "about 17:38 EET",
- "boot": "run setup cell (turbo), engine cell, patches 52/54/57, bot reload cell (README section .58)"
+ "boot": "run setup cell (turbo), engine cell, patches 52/54/57, bot reload cell (README section .58)",
+ "boot_recipe": "After a kernel restart: (1) setup cell (turbo), (2) engine cell, (3) one cell: import urllib.request; SHA='84642695a7b55f8d436d000309b88a36b559119c'; exec(urllib.request.urlopen(f'https://raw.githubusercontent.com/ira7al/zi/{SHA}/colab/boot.py').read().decode()). Needs Kaggle secrets ZI_BOT_TOKEN, ZI_DATA_TOKEN (+ZI_LLM_KEY, GROQ_API_KEY).",
+ "outputs_in_repo": [
+  "outputs/take1_remaster_320k.mp3",
+  "outputs/take2_320k.mp3"
+ ],
+ "queued_work": "none",
+ "engine_patches": [
+  "52",
+  "54 light retry",
+  "57 reference audio (flag fixed in .59)"
+ ]
 }
