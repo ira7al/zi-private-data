@@ -1,5 +1,21 @@
 {
-  "count": 0,
+  "count": 1,
   "owner_telegram_id": 7835590874,
-  "tracks": []
+  "tracks": [
+    {
+      "actual_duration_sec": 345.4,
+      "bpm": 50,
+      "created": "20261128-164515",
+      "genre": "melodic techno",
+      "id": "32dcf651ecd065a134253762",
+      "instrumental": false,
+      "key": "G minor",
+      "language": "en",
+      "prompt": "The track opens with an atmospheric intro featuring dreamy synth pads and heavily reverbed, pitched-up male vocals that create an ethereal texture. A filtered, radio-like spoken word section builds tension before dropping into a powerful melodic techno groove at 0:54. The main body is driven by a punchy four-on-the-floor kick drum, crisp hi-hats, and a deep sub-bassline. The processed lead vocals re-enter over the beat, layered for emphasis, delivering lyrics about time and release. An instrumental break after the first chorus features bright, arpeggiated synths reminiscent of progressive house or trance, which carries through subsequent vocal sections and dynamic builds.",
+      "quality": "standard",
+      "seed": "3217807759",
+      "starred": false,
+      "title": "like"
+    }
+  ]
 }
