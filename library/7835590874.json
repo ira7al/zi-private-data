@@ -1,7 +1,22 @@
 {
-  "count": 6,
+  "count": 7,
   "owner_telegram_id": 7835590874,
   "tracks": [
+    {
+      "actual_duration_sec": 180.0,
+      "bpm": 125,
+      "created": "20261129-025601",
+      "genre": "melodic techno",
+      "id": "14403afc8244d2307fca9dcb",
+      "instrumental": true,
+      "key": "G minor",
+      "language": "en",
+      "prompt": "125 BPM melodic techno, dark, melancholic, cinematic, late-night, G minor, soft kick, deep rolling bass, evolving arps, emotive pads, long atmospheric intro, distant reverb vocal chops. Instrumental, no vocals. Structure in bars: intro 12, build 12, drop 16, breakdown 16, build 8, second drop 22, outro 8 bars (about 94 bars at 125 BPM). Spacious warm mix, clean low mids. Heavy mono-solid low end, focused stereo with a solid center, soft warm top end (not bright), warm polished master with headroom (not over-limited), few elements each well placed, no muddy mids, background layers low and ducked. Theme: Techno melodic progressive baseline darkness oriental dancing nay base instruments girls vocal bpm 125 3:00 minutes. Unexpected harmonic turns, unusual textures, experimental sound design.",
+      "quality": "standard",
+      "seed": "2780471168",
+      "starred": false,
+      "title": "melodic techno Track 0258"
+    },
     {
       "actual_duration_sec": 161.0,
       "bpm": 100,
