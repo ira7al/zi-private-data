@@ -1,7 +1,37 @@
 {
-  "count": 2,
+  "count": 4,
   "owner_telegram_id": 7835590874,
   "tracks": [
+    {
+      "actual_duration_sec": 330.0,
+      "bpm": 126,
+      "created": "20261129-001128",
+      "genre": "melodic techno",
+      "id": "ad62a6fd369e8c205ace23df",
+      "instrumental": true,
+      "key": "D minor",
+      "language": "en",
+      "prompt": "electronic dance music, 126 BPM, D minor, melancholic, emotional, late-night, balanced, smooth, steady four-on-the-floor groove, heavy sub bass, deep low end, tight, centered mix, soft, rounded top end, immediate full-energy opening, two or more drum-less breakdowns with rebuilds, main peak in the middle. Theme: Techno melodic progressive bass dark oriental nay. Instrumental, girls vocals. Length about 1:30. Unexpected harmonic turns, unusual textures, experimental sound design.",
+      "quality": "standard",
+      "seed": "1878855697",
+      "starred": false,
+      "title": "melodic techno Track 0015"
+    },
+    {
+      "actual_duration_sec": 330.0,
+      "bpm": 126,
+      "created": "20261129-000300",
+      "genre": "electronic dance music",
+      "id": "7a6d60ca88a610fee9590247",
+      "instrumental": true,
+      "key": "D minor",
+      "language": "en",
+      "prompt": "electronic dance music, 126 BPM, D minor, melancholic, emotional, late-night, balanced, smooth, steady four-on-the-floor groove, heavy sub bass, deep low end, tight, centered mix, soft, rounded top end, immediate full-energy opening, two or more drum-less breakdowns with rebuilds, main peak in the middle. Theme: Heavy bass techno track, driving, 126 BPM, with punchy snares and deep bassline. Instrumental, no vocals. Length about 5:30. Unexpected harmonic turns, unusual textures, experimental sound design.",
+      "quality": "standard",
+      "seed": "1807767530",
+      "starred": false,
+      "title": "electronic dance music Track 0006"
+    },
     {
       "actual_duration_sec": 330.0,
       "bpm": 126,
